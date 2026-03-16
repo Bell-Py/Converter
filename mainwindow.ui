@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>732</width>
+    <height>391</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QTabWidget" name="tabWidget">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>20</y>
+      <width>681</width>
+      <height>291</height>
+     </rect>
+    </property>
+    <property name="currentIndex">
+     <number>0</number>
+    </property>
+    <widget class="QWidget" name="Length">
+     <attribute name="title">
+      <string>Length</string>
+     </attribute>
+     <widget class="QWidget" name="">
+      <property name="geometry">
+       <rect>
+        <x>60</x>
+        <y>30</y>
+        <width>561</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_5">
+       <item row="0" column="0">
+        <widget class="QLineEdit" name="your_num1"/>
+       </item>
+       <item row="0" column="1">
+        <widget class="QComboBox" name="figli1">
+         <item>
+          <property name="text">
+           <string>meters (m)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>kilometers (km)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>inches (in)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>feet (ft)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>milts (mi)</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="">
+      <property name="geometry">
+       <rect>
+        <x>60</x>
+        <y>100</y>
+        <width>561</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_6">
+       <item row="0" column="0">
+        <widget class="QLineEdit" name="your_num_2"/>
+       </item>
+       <item row="0" column="1">
+        <widget class="QComboBox" name="figli2">
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <item>
+          <property name="text">
+           <string>meters (m)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>kilometers (km)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>inches (in)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>feet (ft)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>miles (mi)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string/>
+          </property>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="Mass">
+     <attribute name="title">
+      <string>Mass</string>
+     </attribute>
+     <widget class="QWidget" name="">
+      <property name="geometry">
+       <rect>
+        <x>60</x>
+        <y>30</y>
+        <width>561</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_3">
+       <item row="0" column="0">
+        <widget class="QLineEdit" name="sobaka1"/>
+       </item>
+       <item row="0" column="1">
+        <widget class="QComboBox" name="figli_3">
+         <item>
+          <property name="text">
+           <string>kilograms (kg)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>pounds (lb)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>ounces (oz)</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="">
+      <property name="geometry">
+       <rect>
+        <x>60</x>
+        <y>100</y>
+        <width>561</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_4">
+       <item row="0" column="0">
+        <widget class="QLineEdit" name="sobaka2"/>
+       </item>
+       <item row="0" column="1">
+        <widget class="QComboBox" name="figli_4">
+         <item>
+          <property name="text">
+           <string>kilograms (kg)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>pounds (lb)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>ounces (oz)</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="Temperature">
+     <attribute name="title">
+      <string>Temperature</string>
+     </attribute>
+     <widget class="QWidget" name="">
+      <property name="geometry">
+       <rect>
+        <x>60</x>
+        <y>100</y>
+        <width>551</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <layout class="QGridLayout" name="gridLayout">
+       <item row="0" column="0">
+        <widget class="QLineEdit" name="goldn2"/>
+       </item>
+       <item row="0" column="1">
+        <widget class="QComboBox" name="pelmen1">
+         <item>
+          <property name="text">
+           <string>celsius (°C)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>fahrenheit (°F)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>kelvin (K)</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="">
+      <property name="geometry">
+       <rect>
+        <x>60</x>
+        <y>30</y>
+        <width>551</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_2">
+       <item row="0" column="0">
+        <widget class="QLineEdit" name="goldn1"/>
+       </item>
+       <item row="0" column="1">
+        <widget class="QComboBox" name="pelmen2">
+         <item>
+          <property name="text">
+           <string>celsius (°C)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>fahrenheit (°F)</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>kelvin (K)</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>732</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuConverter">
+    <property name="title">
+     <string>Converter</string>
+    </property>
+   </widget>
+   <addaction name="menuConverter"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
