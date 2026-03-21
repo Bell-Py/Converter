@@ -11,6 +11,7 @@ qt_add_executable(Converter
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
+    converter.h converter.cpp
 )
 
 target_link_libraries(Converter

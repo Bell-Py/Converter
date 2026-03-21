@@ -2,6 +2,9 @@
 #define MAINWINDOW_H
 
 #include <QMainWindow>
+#include "Converter.h"
+#include <QLineEdit>
+#include <QComboBox>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -19,5 +22,10 @@ public:
 
 private:
     Ui::MainWindow *ui;
+
+    Converter::Mode currentMode();
+    void convertAndSet(QLineEdit*, QLineEdit*, QComboBox*, QComboBox*);
+    void onUnitsChanged();
 };
+
 #endif // MAINWINDOW_H

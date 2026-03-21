@@ -30,29 +30,29 @@ public:
     QWidget *centralwidget;
     QTabWidget *tabWidget;
     QWidget *Length;
-    QWidget *widget;
+    QWidget *layoutWidget;
     QGridLayout *gridLayout_5;
     QLineEdit *your_num1;
     QComboBox *figli1;
-    QWidget *widget1;
+    QWidget *layoutWidget1;
     QGridLayout *gridLayout_6;
     QLineEdit *your_num_2;
     QComboBox *figli2;
     QWidget *Mass;
-    QWidget *widget2;
+    QWidget *layoutWidget2;
     QGridLayout *gridLayout_3;
     QLineEdit *sobaka1;
     QComboBox *figli_3;
-    QWidget *widget3;
+    QWidget *layoutWidget3;
     QGridLayout *gridLayout_4;
     QLineEdit *sobaka2;
     QComboBox *figli_4;
     QWidget *Temperature;
-    QWidget *widget4;
+    QWidget *layoutWidget4;
     QGridLayout *gridLayout;
     QLineEdit *goldn2;
     QComboBox *pelmen1;
-    QWidget *widget5;
+    QWidget *layoutWidget5;
     QGridLayout *gridLayout_2;
     QLineEdit *goldn1;
     QComboBox *pelmen2;
@@ -72,18 +72,18 @@ public:
         tabWidget->setGeometry(QRect(20, 20, 681, 291));
         Length = new QWidget();
         Length->setObjectName("Length");
-        widget = new QWidget(Length);
-        widget->setObjectName("widget");
-        widget->setGeometry(QRect(60, 30, 561, 41));
-        gridLayout_5 = new QGridLayout(widget);
+        layoutWidget = new QWidget(Length);
+        layoutWidget->setObjectName("layoutWidget");
+        layoutWidget->setGeometry(QRect(60, 30, 561, 41));
+        gridLayout_5 = new QGridLayout(layoutWidget);
         gridLayout_5->setObjectName("gridLayout_5");
         gridLayout_5->setContentsMargins(0, 0, 0, 0);
-        your_num1 = new QLineEdit(widget);
+        your_num1 = new QLineEdit(layoutWidget);
         your_num1->setObjectName("your_num1");
 
         gridLayout_5->addWidget(your_num1, 0, 0, 1, 1);
 
-        figli1 = new QComboBox(widget);
+        figli1 = new QComboBox(layoutWidget);
         figli1->addItem(QString());
         figli1->addItem(QString());
         figli1->addItem(QString());
@@ -93,18 +93,18 @@ public:
 
         gridLayout_5->addWidget(figli1, 0, 1, 1, 1);
 
-        widget1 = new QWidget(Length);
-        widget1->setObjectName("widget1");
-        widget1->setGeometry(QRect(60, 100, 561, 41));
-        gridLayout_6 = new QGridLayout(widget1);
+        layoutWidget1 = new QWidget(Length);
+        layoutWidget1->setObjectName("layoutWidget1");
+        layoutWidget1->setGeometry(QRect(60, 100, 561, 41));
+        gridLayout_6 = new QGridLayout(layoutWidget1);
         gridLayout_6->setObjectName("gridLayout_6");
         gridLayout_6->setContentsMargins(0, 0, 0, 0);
-        your_num_2 = new QLineEdit(widget1);
+        your_num_2 = new QLineEdit(layoutWidget1);
         your_num_2->setObjectName("your_num_2");
 
         gridLayout_6->addWidget(your_num_2, 0, 0, 1, 1);
 
-        figli2 = new QComboBox(widget1);
+        figli2 = new QComboBox(layoutWidget1);
         figli2->addItem(QString());
         figli2->addItem(QString());
         figli2->addItem(QString());
@@ -119,18 +119,18 @@ public:
         tabWidget->addTab(Length, QString());
         Mass = new QWidget();
         Mass->setObjectName("Mass");
-        widget2 = new QWidget(Mass);
-        widget2->setObjectName("widget2");
-        widget2->setGeometry(QRect(60, 30, 561, 41));
-        gridLayout_3 = new QGridLayout(widget2);
+        layoutWidget2 = new QWidget(Mass);
+        layoutWidget2->setObjectName("layoutWidget2");
+        layoutWidget2->setGeometry(QRect(60, 30, 561, 41));
+        gridLayout_3 = new QGridLayout(layoutWidget2);
         gridLayout_3->setObjectName("gridLayout_3");
         gridLayout_3->setContentsMargins(0, 0, 0, 0);
-        sobaka1 = new QLineEdit(widget2);
+        sobaka1 = new QLineEdit(layoutWidget2);
         sobaka1->setObjectName("sobaka1");
 
         gridLayout_3->addWidget(sobaka1, 0, 0, 1, 1);
 
-        figli_3 = new QComboBox(widget2);
+        figli_3 = new QComboBox(layoutWidget2);
         figli_3->addItem(QString());
         figli_3->addItem(QString());
         figli_3->addItem(QString());
@@ -138,18 +138,18 @@ public:
 
         gridLayout_3->addWidget(figli_3, 0, 1, 1, 1);
 
-        widget3 = new QWidget(Mass);
-        widget3->setObjectName("widget3");
-        widget3->setGeometry(QRect(60, 100, 561, 41));
-        gridLayout_4 = new QGridLayout(widget3);
+        layoutWidget3 = new QWidget(Mass);
+        layoutWidget3->setObjectName("layoutWidget3");
+        layoutWidget3->setGeometry(QRect(60, 100, 561, 41));
+        gridLayout_4 = new QGridLayout(layoutWidget3);
         gridLayout_4->setObjectName("gridLayout_4");
         gridLayout_4->setContentsMargins(0, 0, 0, 0);
-        sobaka2 = new QLineEdit(widget3);
+        sobaka2 = new QLineEdit(layoutWidget3);
         sobaka2->setObjectName("sobaka2");
 
         gridLayout_4->addWidget(sobaka2, 0, 0, 1, 1);
 
-        figli_4 = new QComboBox(widget3);
+        figli_4 = new QComboBox(layoutWidget3);
         figli_4->addItem(QString());
         figli_4->addItem(QString());
         figli_4->addItem(QString());
@@ -160,18 +160,18 @@ public:
         tabWidget->addTab(Mass, QString());
         Temperature = new QWidget();
         Temperature->setObjectName("Temperature");
-        widget4 = new QWidget(Temperature);
-        widget4->setObjectName("widget4");
-        widget4->setGeometry(QRect(60, 100, 551, 41));
-        gridLayout = new QGridLayout(widget4);
+        layoutWidget4 = new QWidget(Temperature);
+        layoutWidget4->setObjectName("layoutWidget4");
+        layoutWidget4->setGeometry(QRect(60, 100, 551, 41));
+        gridLayout = new QGridLayout(layoutWidget4);
         gridLayout->setObjectName("gridLayout");
         gridLayout->setContentsMargins(0, 0, 0, 0);
-        goldn2 = new QLineEdit(widget4);
+        goldn2 = new QLineEdit(layoutWidget4);
         goldn2->setObjectName("goldn2");
 
         gridLayout->addWidget(goldn2, 0, 0, 1, 1);
 
-        pelmen1 = new QComboBox(widget4);
+        pelmen1 = new QComboBox(layoutWidget4);
         pelmen1->addItem(QString());
         pelmen1->addItem(QString());
         pelmen1->addItem(QString());
@@ -179,18 +179,18 @@ public:
 
         gridLayout->addWidget(pelmen1, 0, 1, 1, 1);
 
-        widget5 = new QWidget(Temperature);
-        widget5->setObjectName("widget5");
-        widget5->setGeometry(QRect(60, 30, 551, 41));
-        gridLayout_2 = new QGridLayout(widget5);
+        layoutWidget5 = new QWidget(Temperature);
+        layoutWidget5->setObjectName("layoutWidget5");
+        layoutWidget5->setGeometry(QRect(60, 30, 551, 41));
+        gridLayout_2 = new QGridLayout(layoutWidget5);
         gridLayout_2->setObjectName("gridLayout_2");
         gridLayout_2->setContentsMargins(0, 0, 0, 0);
-        goldn1 = new QLineEdit(widget5);
+        goldn1 = new QLineEdit(layoutWidget5);
         goldn1->setObjectName("goldn1");
 
         gridLayout_2->addWidget(goldn1, 0, 0, 1, 1);
 
-        pelmen2 = new QComboBox(widget5);
+        pelmen2 = new QComboBox(layoutWidget5);
         pelmen2->addItem(QString());
         pelmen2->addItem(QString());
         pelmen2->addItem(QString());
@@ -214,7 +214,7 @@ public:
 
         retranslateUi(MainWindow);
 
-        tabWidget->setCurrentIndex(0);
+        tabWidget->setCurrentIndex(2);
 
 
         QMetaObject::connectSlotsByName(MainWindow);
